@@ -1,4 +1,4 @@
-# Pages
+# Robot Car Wiki
 * [Roadmap][roadmap]
 * [Hardware][hardware]
 
